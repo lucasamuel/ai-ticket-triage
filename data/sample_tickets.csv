@@ -1,0 +1,6 @@
+id,ticket,categoria,prioridade
+1,"Não consigo finalizar nenhuma venda desde ontem. Todos os meus clientes estão sendo afetados.",Instabilidade,Crítica
+2,"Como faço para alterar meu e-mail cadastrado?",Conta/Acesso,Baixa
+3,"Fiz um PIX há duas horas e o pagamento ainda não apareceu na minha conta.",Pagamento,Alta
+4,"Minha API está retornando erro 500 em todas as requisições e a integração parou de funcionar.",Integração,Alta
+5,"Meu dinheiro não caiu ainda.",Outro,Média
